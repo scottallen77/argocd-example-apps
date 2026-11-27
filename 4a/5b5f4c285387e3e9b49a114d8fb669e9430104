@@ -1,0 +1,14 @@
+guestbook/guestbook-ui-deployment.yaml
+  h_00fe62b723c82c 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4a5b5f4c285387e3e9b49a114d8fb669e9430104",
+  "prompts": {},
+  "humans": {
+    "h_00fe62b723c82c": {
+      "author": "Scott Allen <scott.allen@vonage.com>"
+    }
+  }
+}
