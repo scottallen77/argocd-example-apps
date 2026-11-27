@@ -1,0 +1,14 @@
+helm-guestbook/values-custom.yaml
+  h_00fe62b723c82c 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ffdc94bffc340804e5be0550213e21f6f7ebf1ea",
+  "prompts": {},
+  "humans": {
+    "h_00fe62b723c82c": {
+      "author": "Scott Allen <scott.allen@vonage.com>"
+    }
+  }
+}
